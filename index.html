@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wins Agro Development</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>🌱 Wins Agro Development</h1>
+    <p>Smart Agriculture System</p>
+</header>
+
+<!-- AI Crop Doctor -->
+<div class="card">
+    <div class="card-header">AI Crop Doctor</div>
+    <video id="video" autoplay></video>
+    <button onclick="startCamera()">Start Camera</button>
+    <button onclick="capture()">Diagnose</button>
+    <p id="result">Result: Waiting...</p>
+</div>
+
+<!-- Weather -->
+<div class="card">
+    <div class="card-header">Weather</div>
+    <p>Temperature: <span id="temp">--</span>°C</p>
+    <button onclick="getWeather()">Get Weather</button>
+</div>
+
+<!-- Profit -->
+<div class="card">
+    <div class="card-header">Profit Calculator</div>
+    <input type="number" id="yield" placeholder="Yield">
+    <input type="number" id="cost" placeholder="Cost">
+    <button onclick="calculate()">Calculate</button>
+    <p id="profit"></p>
+</div>
+
+<!-- Soil -->
+<div class="card">
+    <div class="card-header">Soil Moisture</div>
+    <p id="soil">--%</p>
+    <button onclick="soilCheck()">Check</button>
+</div>
+
+<!-- Irrigation -->
+<div class="card">
+    <div class="card-header">Irrigation</div>
+    <input type="number" id="water" placeholder="Minutes">
+    <button onclick="irrigation()">Start</button>
+    <p id="waterResult"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
